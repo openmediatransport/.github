@@ -71,5 +71,8 @@ https://github.com/MikanseiLaboratory/openmediatransport-rs
 
 [Download Now](https://assetstore.unity.com/packages/tools/video/open-media-transport-omt-network-video-sender-lite-417242)
 
+### MAYORBOOMER (https://github.com/MAYORBOOMER)
 
+* OMT Audio Bridge: VST3 plugins (OMT Receive, OMT Receive Multi, OMT Send) to receive and send OMT audio in a DAW (Windows, beta)
 
+[Download Now](https://github.com/MAYORBOOMER/omt-audio-bridge/releases/latest)
